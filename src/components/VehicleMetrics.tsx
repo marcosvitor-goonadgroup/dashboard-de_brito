@@ -3,11 +3,15 @@ import { ProcessedCampaignData, Filters } from '../types/campaign';
 import BenchmarkIndicator from './BenchmarkIndicator';
 import logoTodaMateria from '../images/logo-toda_materia.svg';
 import logoDailymotion from '../images/dailymotion_logo.svg';
+import logoMoovit from '../images/Moovit_Logo.png';
+import logoCittamobi from '../images/logo_cittamobi.png';
 
 const vehicleLogoImages: Record<string, string> = {
   'Toda Matéria': logoTodaMateria,
   'Toda Materia': logoTodaMateria,
   'Dailymotion': logoDailymotion,
+  'Moovit': logoMoovit,
+  'Cittamobi': logoCittamobi,
 };
 
 interface VehicleMetricsProps {

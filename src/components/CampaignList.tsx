@@ -5,6 +5,8 @@ import { toSlug } from '../utils/slug';
 import logoMtur from '../images/MTUR_Logo.png';
 import logoMinisterioSaude from '../images/Logo_Ministerio_da_Saude.png';
 import logoSebrae from '../images/Sebrae_logo.svg';
+// O MEC não tem logo próprio no projeto; usamos o logo do gov.br
+import logoGovBr from '../images/Logo_Gov_br.svg';
 
 const clientLogos: Record<string, string> = {
   'Ministério do Turismo': logoMtur,
@@ -17,6 +19,11 @@ const clientLogos: Record<string, string> = {
   'MINISTERIO DA SAUDE': logoMinisterioSaude,
   'Sebrae': logoSebrae,
   'SEBRAE': logoSebrae,
+  'Ministério da Educação': logoGovBr,
+  'MINISTÉRIO DA EDUCAÇÃO': logoGovBr,
+  'Ministerio da Educacao': logoGovBr,
+  'MINISTERIO DA EDUCACAO': logoGovBr,
+  'MEC': logoGovBr,
 };
 
 interface CampaignListProps {
